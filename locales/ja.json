@@ -1,0 +1,8 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Road Step"
+  },
+  "android": {
+    "app_name": "Road Step"
+  }
+}

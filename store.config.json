@@ -1,0 +1,50 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "copyright": "2026 hayashi7007-lab",
+    "categories": [
+      "EDUCATION",
+      "LIFESTYLE"
+    ],
+    "info": {
+      "ja": {
+        "title": "Road Step",
+        "subtitle": "はじめての車選びを一歩ずつ体験",
+        "description": "Road Stepは、はじめて車を買う人のための練習アプリです。予算から個人オーナーの中古車を探し、購入リクエストから納車までの流れを一歩ずつ体験できます。\n\n■ 予算で探す\n・予算スライダーと＋／−ボタンで、総額25万円〜150万円の間を5万円ずつ調整できます\n・予算内の車が安い順に一覧で表示されます\n・一覧の車には「修復歴なし」などの安心バッジが付いています\n\n■ 詳細と安心チェック\n・年式、走行距離、場所、オーナーのひとことを確認できます\n・修復歴なし／整備記録あり／禁煙車／ワンオーナー／車検1年以上の5項目を、理由つきでチェックできます\n・車ごとの「はじめてポイント」で、見るべきところがわかります\n\n■ 購入までの道のり\n・リクエスト送信 → オーナーから返信 → 試乗 → 契約・名義変更 → 納車の5ステップを順番に進めます\n・試乗ではブレーキやエアコンなどの確認項目、契約では印鑑証明書や車庫証明書などの書類をチェックリストで確認します\n・納車まで進むと「納車おめでとう！」のお祝い画面が表示されます\n・進行中の道のりはホーム画面から続きを再開でき、最初からやり直すこともできます\n\n■ ご注意\n掲載している車やオーナーはアプリ内のサンプルデータです。実際の購入やお支払いは発生せず、リクエストが誰かに送信されることもありません。\n\n日本語と英語の切り替えに対応しています。",
+        "keywords": [
+          "中古車",
+          "はじめての車",
+          "車選び",
+          "予算で探す",
+          "試乗チェック",
+          "車購入",
+          "初心者"
+        ],
+        "promoText": "予算スライダーで車を探して、試乗・契約・納車までを体験。はじめて車を買う前に、流れとチェックポイントを楽しく予習できます。",
+        "marketingUrl": "https://hayashi7007-lab.github.io/road-step/",
+        "supportUrl": "https://github.com/hayashi7007-lab/road-step/issues",
+        "privacyPolicyUrl": "https://hayashi7007-lab.github.io/road-step/privacy.html#ja"
+      },
+      "en-US": {
+        "title": "Road Step",
+        "subtitle": "Walk through buying a car",
+        "description": "Road Step is a practice app for people buying their very first car. Pick a budget, browse used cars from private owners, and walk through every step from purchase request to delivery.\n\nFind cars by budget\n- Set your total budget from ¥250,000 to ¥1,500,000 in ¥50,000 steps with a slider or +/- buttons\n- See the cars within your budget, sorted from lowest price\n- Each car shows safety badges such as \"No major repairs\"\n\nDetails and safety check\n- See the year, mileage, area and a note from the owner\n- Review five checks with short explanations: no major repairs, service records, non-smoking, one owner, and 1+ year of inspection left\n- Read a first-timer tip for each car\n\nYour road to purchase\n- Move through five steps: request sent, reply from owner, test drive, contract and name change, and delivery\n- Tick off checklists for the test drive (brakes, A/C, noises, view) and the papers you need for the contract\n- Reach delivery to see a \"Congrats on your new car!\" celebration\n- Continue any journey from the home screen, or start one over\n\nPlease note\nAll cars and owners are sample data built into the app. No real purchase or payment happens, and no request is sent to anyone.\n\nSwitch between Japanese and English at any time.",
+        "keywords": [
+          "used cars",
+          "first car",
+          "car buying",
+          "budget",
+          "test drive",
+          "beginner",
+          "checklist",
+          "delivery",
+          "kei car"
+        ],
+        "promoText": "Find a car that fits your budget, then practice the whole path: test drive, contract and delivery. A friendly rehearsal before buying your first car.",
+        "marketingUrl": "https://hayashi7007-lab.github.io/road-step/",
+        "supportUrl": "https://github.com/hayashi7007-lab/road-step/issues",
+        "privacyPolicyUrl": "https://hayashi7007-lab.github.io/road-step/privacy.html#en"
+      }
+    }
+  }
+}
